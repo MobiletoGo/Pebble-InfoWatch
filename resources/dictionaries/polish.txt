@@ -1,0 +1,1 @@
+ty %d|%d stycznia|%d lutego|%d marca|%d kwietnia|%d maja|%d czerwca|%d lipca|%d sierpnia|%d wrzesnia|%d pazdziernika|%d listopada|%d grudnia|niedziela|poniedzialek|wtorek|sroda|czwartek|piątek|sobota|po|wt|sr|cz|pi|so|ni|e

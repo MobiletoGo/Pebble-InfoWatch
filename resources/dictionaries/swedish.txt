@@ -1,0 +1,1 @@
+Ve %d|%d Januari|%d Februari|%d Mars|%d April|%d Maj|%d Juni|%d Juli|%d Augusti|%d September|%d Oktober|%d November|%d December|Söndag|Måndag|Tisdag|Onsdag|Torsdag|Fredag|Lördag|Ma|Ti|On|To|Fr|Lö|Sö|e

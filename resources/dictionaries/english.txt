@@ -1,0 +1,1 @@
+WK %d|January %d|February %d|March %d|April %d|May %d|June %d|July %d|August %d|September %d|October %d|November %d|December %d|Sunday|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Mo|Tu|We|Th|Fr|Sa|Su|e

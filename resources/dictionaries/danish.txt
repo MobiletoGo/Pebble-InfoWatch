@@ -1,0 +1,1 @@
+CW %d|%d. Januar|%d. Februar|%d. Marts|%d. April|%d. Maj|%d. Juni|%d. Juli|%d. August|%d. September|%d. Oktober|%d. November|%d. December|Søndag|Mandag|Tirsdag|Onsdag|Torsdag|Fredag|Lørdag|Ma|Ti|On|To|Fr|Lo|So|e

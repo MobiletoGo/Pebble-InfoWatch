@@ -1,0 +1,1 @@
+CW %d|január %d|február %d|március %d|április %d|május %d|június %d|július %d|augusztus %d|szeptember %d|október %d|november %d|december %d|vasárnap|hétfo|kedd|szerda|csütörtök|péntek|szombat|hé|ke|sz|cs|pé|sz|va|e

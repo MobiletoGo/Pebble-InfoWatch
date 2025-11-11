@@ -1,0 +1,1 @@
+Vi %d|%d.Tammikuu|%d.Helmikuu|%d.Maaliskuu|%d.Huhtikuu|%d.Toukokuu|%d.Kesäkuu|%d.Heinäkuu|%d.Elokuu|%d.Syyskuu|%d.Lokakuu|%d.Marraskuu|%d.Joulukuu|Sunnuntai|Maanantai|Tiistai|Keskiviikko|Torstai|Perjantai|Lauantai|Ma|Ti|Ke|To|Pe|La|Su|e

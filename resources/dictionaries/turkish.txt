@@ -1,0 +1,1 @@
+Hft %d|%d Ocak|%d Şubat|%d Mart|%d Nisan|%d Mayıs|%d Haziran|%d Temmuz|%d Ağustos|%d Eylül|%d Ekim|%d Kasım|%d Aralık|Pazar|Pazartesi|Salı|Çarşamba|Perşembe|Cuma|Cumartesi|Pt|Sa|Ça|Pe|Cu|Ct|Pz|e

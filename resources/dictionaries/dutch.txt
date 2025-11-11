@@ -1,0 +1,1 @@
+CW %d|%d januari|%d februari|%d maart|%d april|%d mei|%d juni|%d juli|%d augustus|%d september|%d oktober|%d november|%d december|zondag|maandag|dinsdag|woensdag|donderdag|vrijdag|zaterdag|ma|di|wo|do|vr|za|zo|e

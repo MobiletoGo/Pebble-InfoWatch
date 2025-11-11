@@ -1,0 +1,1 @@
+CW %d|%d Gener|%d Febrer|%d Març|%d Abril|%d Maig|%d Juny|%d Juliol|%d Agost|%d Setembre|%d Octubre|%d Novembre|%d Desembre|Diumenge|Dilluns|Dimarts|Dimecres|Dijous|Divendres|Dissabte|dl|dt|dc|dj|dv|ds|dg|e

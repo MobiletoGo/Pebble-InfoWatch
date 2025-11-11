@@ -1,0 +1,993 @@
+{
+  "uuid": "f68b64e8-419e-408c-aff8-1be63b492ad3",
+  "sdkVersion": "3",
+  "targetPlatforms": [
+    "aplite",
+	"diorite",
+	"basalt",
+	"emery",
+	"chalk"
+  ],
+  "shortName": "InfoWatch",
+  "longName": "InfoWatch",
+  "companyName": "www.mobile-to-go.de",
+  "versionCode": 40,
+  "versionLabel": "7.0",
+  "enableMultiJS": false,
+  "watchapp": {
+    "watchface": true
+  },
+  "capabilities": [
+    "configurable",
+    "health"
+  ],
+  "appKeys": {
+    "selectionID": 0,
+    "error": 1,
+    "processing": 2,
+    "nodata": 3,
+    "providerID": 4,
+    "index": 5,
+    "settingsContent": 6,
+    "weatherContent": 7,
+    "forecastContent": 8,
+    "stockContent": 9,
+    "newsContent": 10,
+    "dateContent": 11
+  },
+  "resources": {
+    "media": [
+      {
+        "menuIcon": true,
+        "type": "bitmap",
+        "name": "ICON",
+        "file": "images/icon.png"
+      },
+
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "BATT_EMPTY",
+        "file": "images/watch/batt_empty.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "BATT_CHAR",
+        "file": "images/watch/batt_char.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "BT_CONNECTED",
+        "file": "images/watch/bluetooth_white_small.png"
+      },
+
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "SMALL_SUN",
+        "file": "images/weather/small-sun.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "I_SMALL_SUN",
+        "file": "images/weather/i_small-sun.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "SMALL_RAIN",
+        "file": "images/weather/small-rain.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "I_SMALL_RAIN",
+        "file": "images/weather/i_small-rain.png"
+      },
+
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "SUN_BACKGROUND",
+        "file": "images/worldshadow/sunrise.png"
+      },
+
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_CLEAR_DAY",
+        "file": "images/weather/clear-day.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_CLEAR_NIGHT",
+        "file": "images/weather/clear-night.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_WIND",
+        "file": "images/weather/wind.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_COLD",
+        "file": "images/weather/cold.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_HAIL",
+        "file": "images/weather/hail.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_PARTLY_CLOUDY_DAY",
+        "file": "images/weather/partly-cloudy-day.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_PARTLY_CLOUDY_NIGHT",
+        "file": "images/weather/partly-cloudy-night.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_FOG",
+        "file": "images/weather/fog.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_RAIN",
+        "file": "images/weather/rain.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_SNOW",
+        "file": "images/weather/snow.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_SLEET",
+        "file": "images/weather/sleet.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_SNOW_SLEET",
+        "file": "images/weather/snow-sleet.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_RAIN_SLEET",
+        "file": "images/weather/rain-sleet.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_RAIN_SNOW",
+        "file": "images/weather/rain-snow.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_RAIN_THUNDER",
+        "file": "images/weather/rain-thunder.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_CLOUDY",
+        "file": "images/weather/cloudy.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_THUNDER",
+        "file": "images/weather/thunder.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_NOT_AVAILABLE",
+        "file": "images/weather/not-available.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "aplite", "diorite" ],
+        "name": "ICON_DRIZZLE",
+        "file": "images/weather/drizzle.png"
+      },
+
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "SMALL_STEPS",
+        "file": "images/dailysteps/small-steps.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "I_SMALL_STEPS",
+        "file": "images/dailysteps/i_small-steps.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "SMALL_DISTANCE",
+        "file": "images/dailysteps/small-distance.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "I_SMALL_DISTANCE",
+        "file": "images/dailysteps/i_small-distance.png"
+      },
+
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_PIG",
+        "file": "images/dailysteps/pig.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_SNAIL",
+        "file": "images/dailysteps/snail.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_STARFISH",
+        "file": "images/dailysteps/starfish.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_CAT",
+        "file": "images/dailysteps/cat.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_TURTLE",
+        "file": "images/dailysteps/turtle.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_SNAKE",
+        "file": "images/dailysteps/snake.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_RABBIT",
+        "file": "images/dailysteps/rabbit.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_DELPHINE",
+        "file": "images/dailysteps/delphine.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_LION",
+        "file": "images/dailysteps/lion.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_KANGOROO",
+        "file": "images/dailysteps/kangoroo.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_LEOPARD",
+        "file": "images/dailysteps/leopard.png"
+      },
+      {
+        "type": "bitmap",
+        "memoryFormat": "1Bit",
+        "targetPlatforms": [ "diorite" ],
+        "name": "ICON_FROG",
+        "file": "images/dailysteps/frog.png"
+      },
+
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "BATT_EMPTY",
+        "file": "images/watch/batt_empty.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "BATT_CHAR",
+        "file": "images/watch/batt_char.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "BT_CONNECTED",
+        "file": "images/watch/bluetooth_white_small.png"
+      },
+
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "SMALL_SUN",
+        "file": "images/weather/small-sun.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "I_SMALL_SUN",
+        "file": "images/weather/i_small-sun.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "SMALL_RAIN",
+        "file": "images/weather/small-rain.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "I_SMALL_RAIN",
+        "file": "images/weather/i_small-rain.png"
+      },
+
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "SUN_BACKGROUND",
+        "file": "images/worldshadow/sunrise.png"
+      },
+
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_CLEAR_DAY",
+        "file": "images/weather/clear-day.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_CLEAR_NIGHT",
+        "file": "images/weather/clear-night.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_WIND",
+        "file": "images/weather/wind.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_COLD",
+        "file": "images/weather/cold.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_HAIL",
+        "file": "images/weather/hail.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_PARTLY_CLOUDY_DAY",
+        "file": "images/weather/partly-cloudy-day.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_PARTLY_CLOUDY_NIGHT",
+        "file": "images/weather/partly-cloudy-night.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_FOG",
+        "file": "images/weather/fog.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_RAIN",
+        "file": "images/weather/rain.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_SNOW",
+        "file": "images/weather/snow.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_SLEET",
+        "file": "images/weather/sleet.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_SNOW_SLEET",
+        "file": "images/weather/snow-sleet.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_RAIN_SLEET",
+        "file": "images/weather/rain-sleet.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_RAIN_SNOW",
+        "file": "images/weather/rain-snow.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_RAIN_THUNDER",
+        "file": "images/weather/rain-thunder.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_CLOUDY",
+        "file": "images/weather/cloudy.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_THUNDER",
+        "file": "images/weather/thunder.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_NOT_AVAILABLE",
+        "file": "images/weather/not-available.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_DRIZZLE",
+        "file": "images/weather/drizzle.png"
+      },
+
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_CLEAR_DAY",
+        "file": "images/weather/s_clear-day.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_CLEAR_NIGHT",
+        "file": "images/weather/s_clear-night.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_WIND",
+        "file": "images/weather/s_wind.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_COLD",
+        "file": "images/weather/s_cold.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_HAIL",
+        "file": "images/weather/s_hail.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_PARTLY_CLOUDY_DAY",
+        "file": "images/weather/s_partly-cloudy-day.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_PARTLY_CLOUDY_NIGHT",
+        "file": "images/weather/s_partly-cloudy-night.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_FOG",
+        "file": "images/weather/s_fog.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_RAIN",
+        "file": "images/weather/s_rain.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_SNOW",
+        "file": "images/weather/s_snow.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_SLEET",
+        "file": "images/weather/s_sleet.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_SNOW_SLEET",
+        "file": "images/weather/s_snow-sleet.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_RAIN_SLEET",
+        "file": "images/weather/s_rain-sleet.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_RAIN_SNOW",
+        "file": "images/weather/s_rain-snow.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_RAIN_THUNDER",
+        "file": "images/weather/s_rain-thunder.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_CLOUDY",
+        "file": "images/weather/s_cloudy.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_THUNDER",
+        "file": "images/weather/s_thunder.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_NOT_AVAILABLE",
+        "file": "images/weather/s_not-available.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_DRIZZLE",
+        "file": "images/weather/s_drizzle.png"
+      },
+
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "SMALL_STEPS",
+        "file": "images/dailysteps/small-steps.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "I_SMALL_STEPS",
+        "file": "images/dailysteps/i_small-steps.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "SMALL_DISTANCE",
+        "file": "images/dailysteps/small-distance.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "I_SMALL_DISTANCE",
+        "file": "images/dailysteps/i_small-distance.png"
+      },
+
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_PIG",
+        "file": "images/dailysteps/pig.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_SNAIL",
+        "file": "images/dailysteps/snail.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_STARFISH",
+        "file": "images/dailysteps/starfish.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_CAT",
+        "file": "images/dailysteps/cat.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_TURTLE",
+        "file": "images/dailysteps/turtle.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_SNAKE",
+        "file": "images/dailysteps/snake.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_RABBIT",
+        "file": "images/dailysteps/rabbit.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_DELPHINE",
+        "file": "images/dailysteps/delphine.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_LION",
+        "file": "images/dailysteps/lion.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_KANGOROO",
+        "file": "images/dailysteps/kangoroo.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_LEOPARD",
+        "file": "images/dailysteps/leopard.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "basalt", "emery", "chalk" ],
+        "name": "ICON_FROG",
+        "file": "images/dailysteps/frog.png"
+      },
+
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_PIG",
+        "file": "images/dailysteps/s_pig.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_SNAIL",
+        "file": "images/dailysteps/s_snail.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_STARFISH",
+        "file": "images/dailysteps/s_starfish.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_CAT",
+        "file": "images/dailysteps/s_cat.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_TURTLE",
+        "file": "images/dailysteps/s_turtle.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_SNAKE",
+        "file": "images/dailysteps/s_snake.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_RABBIT",
+        "file": "images/dailysteps/s_rabbit.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_DELPHINE",
+        "file": "images/dailysteps/s_delphine.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_LION",
+        "file": "images/dailysteps/s_lion.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_KANGOROO",
+        "file": "images/dailysteps/s_kangoroo.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_LEOPARD",
+        "file": "images/dailysteps/s_leopard.png"
+      },
+      {
+        "type": "bitmap",
+		"targetPlatforms": [ "emery" ],
+        "name": "ICON_S_FROG",
+        "file": "images/dailysteps/s_frog.png"
+      },
+
+      {
+        "type": "font",
+		"targetPlatforms": [ "aplite", "diorite", "basalt", "chalk" ],
+        "name": "TINY_10",
+        "file": "fonts/VarelaRound-Regular.ttf"
+      },
+      {
+        "type": "font",
+		"targetPlatforms": [ "aplite", "diorite", "basalt", "chalk" ],
+        "name": "RUSSIAN_10",
+        "file": "fonts/russian.ttf"
+      },
+      {
+        "characterRegex": "[0-9:A-Za-z\u00df\u00f6\u00e4\u00fc\u00d6\u00c4\u00dc\u00c0\u00c1\u00c2\u00c3\u00c5\u00c6\u00c7\u00c8\u00c9\u00ca\u00cb\u00cc\u00cd\u00ce\u00cf\u00d0\u00d1\u00d2\u00d3\u00d4\u00d5\u00d7\u00d8\u00d9\u00da\u00db\u00dd\u00de\u00e0\u00e1\u00e2\u00e3\u00e5\u00e6\u00e7\u00e8\u00e9\u00ea\u00eb\u00ec\u00ed\u00ee\u00ef\u00f0\u00f1\u00f2\u00f3\u00f4\u00f5\u00f7\u00f8\u00f9\u00fa\u00fb\u00fd\u00fe\u00ff\u0159\u011b\u010d\u0105\u015e\u0131\u011f\u015f.! ]",
+        "type": "font",
+		"targetPlatforms": [ "aplite", "diorite", "basalt", "chalk" ],
+        "name": "MEDIUM_15",
+        "file": "fonts/Ubuntu-L.ttf"
+      },
+      {
+        "type": "font",
+		"targetPlatforms": [ "aplite", "diorite", "basalt", "chalk" ],
+        "name": "RUSSIAN_14",
+        "file": "fonts/russian.ttf"
+      },
+      {
+        "characterRegex": "[\\-0-9\u00b0FCmcdahkMGTE]",
+        "type": "font",
+		"targetPlatforms": [ "aplite", "diorite", "basalt", "chalk" ],
+        "name": "TALL_35",
+        "file": "fonts/Roboto-Condensed.ttf"
+      },
+      {
+        "characterRegex": "[0-9:]",
+        "type": "font",
+		"targetPlatforms": [ "aplite", "diorite", "basalt", "chalk" ],
+        "name": "BIG_45",
+        "file": "fonts/VarelaRound-Regular.ttf"
+      },
+
+      {
+        "type": "font",
+		"targetPlatforms": [ "emery" ],
+        "name": "TINY_13",
+        "file": "fonts/Ubuntu-L.ttf"
+      },
+      {
+        "type": "font",
+		"targetPlatforms": [ "emery" ],
+        "name": "RUSSIAN_13",
+        "file": "fonts/russian.ttf"
+      },
+      {
+        "type": "font",
+		"targetPlatforms": [ "emery" ],
+        "name": "MEDIUM_18",
+        "file": "fonts/Ubuntu-L.ttf"
+      },
+      {
+        "type": "font",
+		"targetPlatforms": [ "emery" ],
+        "name": "RUSSIAN_18",
+        "file": "fonts/russian.ttf"
+      },
+      {
+        "characterRegex": "[\\-0-9\u00b0FCmcdahkMGTE]",
+        "type": "font",
+		"targetPlatforms": [ "emery" ],
+        "name": "TALL_45",
+        "file": "fonts/Roboto-Condensed.ttf"
+      },
+      {
+        "characterRegex": "[0-9:]",
+        "type": "font",
+		"targetPlatforms": [ "emery" ],
+        "name": "BIG_58",
+        "file": "fonts/VarelaRound-Regular.ttf"
+      },
+
+      {
+        "type": "raw",
+        "name": "LANGUAGE0",
+        "file": "dictionaries/catalan.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE1",
+        "file": "dictionaries/czech.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE2",
+        "file": "dictionaries/danish.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE3",
+        "file": "dictionaries/dutch.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE4",
+        "file": "dictionaries/english.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE5",
+        "file": "dictionaries/finnish.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE6",
+        "file": "dictionaries/french.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE7",
+        "file": "dictionaries/german.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE8",
+        "file": "dictionaries/hungarian.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE9",
+        "file": "dictionaries/italian.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE10",
+        "file": "dictionaries/norwegian.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE11",
+        "file": "dictionaries/polish.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE12",
+        "file": "dictionaries/portuguese.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE13",
+        "file": "dictionaries/slovak.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE14",
+        "file": "dictionaries/spain.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE15",
+        "file": "dictionaries/swedish.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE16",
+        "file": "dictionaries/turkish.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE17",
+        "file": "dictionaries/romanian.txt"
+      },
+      {
+        "type": "raw",
+        "name": "LANGUAGE18",
+        "file": "dictionaries/russian.txt"
+      },
+
+      {
+        "type": "raw",
+        "name": "DUMMYNEWS1",
+        "file": "texts/dummynews1.txt"
+      },
+      {
+        "type": "raw",
+        "name": "DUMMYNEWS2",
+        "file": "texts/dummynews2.txt"
+      }
+    ]
+  }
+}

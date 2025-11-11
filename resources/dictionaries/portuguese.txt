@@ -1,0 +1,1 @@
+Se %d|%d Janeiro|%d Fevereiro|%d Março|%d Abril|%d Maio|%d Junho|%d Julho|%d Agosto|%d Setembro|%d Outubro|%d Novembro|%d Dezembro|Domingo|Segunda|Terça|Quarta|Quinta|Sexta|Sábado|Se|Te|Qa|Qi|Se|Sá|Do|e

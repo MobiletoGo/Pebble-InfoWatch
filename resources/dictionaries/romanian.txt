@@ -1,0 +1,1 @@
+CW %d|%d Ianuarie|%d Februarie|%d Martie|%d Aprilie|%d Mai|%d Iunie|%d Iulie|%d August|%d Septembrie|%d Octombrie|%d Noiembrie|%d Decembrie|Duminica|Luni|Marti|Miercuri|Joi|Vineri|Sâmbata|Lu|Ma|Mi|Jo|Vi|Sa|Du|e

@@ -1,0 +1,1 @@
+CW %d|%d. Januar|%d. Februar|%d. Marec|%d. April|%d. Maj|%d. Jun|%d. Jul|%d. August|%d. September|%d. Oktober|%d. November|%d. December|Nedela|Pondelok|Utorok|Streda|Stvrtok|Piatok|Sobota|Po|Ut|Se|Sr|Pi|So|Ne|e

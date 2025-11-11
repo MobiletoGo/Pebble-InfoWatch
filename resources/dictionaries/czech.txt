@@ -1,0 +1,1 @@
+CW %d|%d leden|%d únor|%d březen|%d duben|%d květen|%d červen|%d červenec|%d srpen|%d září|%d říjen|%d listopad|%d prosinec|neděle|pondělí|úterý|středa|čtvrtek|pátek|sobota|po|út|st|ct|pá|so|ne|e

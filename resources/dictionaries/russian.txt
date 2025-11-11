@@ -1,0 +1,1 @@
+ND %d|ÂnvarÔ %d|FevralÔ %d|Marta %d|AprelÔ %d|MaÔ %d|I¥nÔ %d |I¥lÔ %d|Avgusta %d|SentÔbrÔ %d|OktÔbrÔ %d|NoÔbrÔ %d|DekabrÔ %d|VoskresenÝe|PonedelÝnik|Vtornik|Sreda|^etverg|PÔtnica|Subbota|Pn|Vt|Sr|^t|Pt|Sb|Vs|e

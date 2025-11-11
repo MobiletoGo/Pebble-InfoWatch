@@ -1,0 +1,1 @@
+se %d|%d enero|%d febrero|%d marzo|%d abril|%d mayo|%d junio|%d julio|%d agosto|%d septiembre|%d octubre|%d noviembre|%d diciembre|domingo|lunes|martes|miércoles|jueves|viernes|sábado|lu|ma|mi|ju|vi|sá|do|e

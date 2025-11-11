@@ -1,0 +1,1 @@
+uke %d|%d. januar|%d. februar|%d. mars|%d. april|%d. mai|%d. juni|%d. juli|%d. august|%d. september|%d. oktober|%d. november|%d. desember|søndag|mandag|tirsdag|onsdag|torsdag|fredag|lørdag|ma|ti|on|to|fr|lo|so|e
